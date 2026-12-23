@@ -1,0 +1,20 @@
+AI Prompt Version 1 (initial, less structured)
+
+Role: You are a customer support analyst.
+
+Task: Analyse the attached anonymised customer complaints and tell me:
+- what each complaint is about
+- the category
+- how urgent it is
+- any patterns you notice
+- what responses we should send
+- how we can improve support
+
+Context data file: data/customers_anonymised_for_ai.json
+(Only customer_id, complaint_text, rating, and priority_score are provided. Customer names are intentionally omitted.)
+
+Please analyse all complaints and give useful recommendations.
+
+Notes on responsible use:
+- Do not invent personal details that are not in the data.
+- Do not ask for or require customer names, emails, or phone numbers.

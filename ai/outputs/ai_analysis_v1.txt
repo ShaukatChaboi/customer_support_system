@@ -1,0 +1,49 @@
+AI Output Version 1 (from prompt_v1 — unstructured prose)
+Tool used: ChatGPT / Claude-style assistant (manual chat workflow)
+Status: DRAFT AI OUTPUT — not verified facts
+
+Overall impression
+There are lots of angry customers. Many payment and delivery problems. Some products are broken. Support quality seems uneven.
+
+Per-complaint notes (abbreviated)
+- C001: Double charged Rs 3500 on order 4821. High urgency. Refund needed.
+- C002: Late delivery for a wedding. High.
+- C003: Blender motor burnt. Replacement.
+- C004: Agent hung up. Moderate.
+- C005: Password reset link expired. Account issue.
+- C006: Payment deducted but no confirmation. High.
+- C007: Package left in rain. Delivery.
+- C008: Cracked phone. Refund.
+- C009: Slow chat. Low.
+- C010: Suspicious login. High security.
+- C011: GST charged twice on order 5102.
+- C012: Marked delivered but missing. High.
+- C013: Laptop battery drain.
+- C014: No email reply for 8 days.
+- C015: Wants receipt PDF.
+- C016: Changing delivery dates.
+- C017: Headphones crackling.
+- C018: Update billing address.
+- C019: Missed callback about refund.
+- C020: Double charge and damaged item.
+- C021: One day late, acceptable.
+- C022: Smartwatch freezes.
+- C023: 2FA SMS missing.
+- C024: Promo code failed.
+- C025: Wants more FAQ articles.
+- C027: Incomplete name test row — ignore?
+
+Patterns
+Payment failures and double charges are common. Delivery reliability is a concern. Defective electronics appear often. Customers expect faster replies.
+
+Recommendations
+Hire more agents, always refund immediately, fire the courier partner, and use AI to auto-reply to every ticket.
+
+Customer expectations
+Refunds, replacements, security locks, and clearer delivery dates.
+
+CAUTION (observed during refinement):
+This v1 output is vague, mixes opinion with fact, and includes unsafe advice
+("always refund immediately", "fire the courier partner") that is not grounded
+in policy evidence. Prompt v2 was written to force structured JSON, closed
+category lists, and uncertainty notes.

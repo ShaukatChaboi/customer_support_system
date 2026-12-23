@@ -1,0 +1,325 @@
+{
+  "meta": {
+    "prompt_version": "v2",
+    "source_file": "data/customers_anonymised_for_ai.json",
+    "disclaimer": "AI-generated decision support only. Validate against original data before acting.",
+    "pii_policy": "No customer names, emails, or phone numbers were included in the prompt context."
+  },
+  "complaints": [
+    {
+      "customer_id": "C001",
+      "nature_of_complaint": "Customer reports a duplicate charge of Rs 3500 on order #4821 and requests an immediate refund.",
+      "category": "payment",
+      "secondary_topics": [],
+      "priority": "high",
+      "customer_expectation": "Refund of the extra charge quickly, with confirmation.",
+      "response_suggestion": "Acknowledge the double-charge report, open a payment investigation for order #4821, confirm timeline for refund decision, and escalate to billing.",
+      "uncertainty_notes": ""
+    },
+    {
+      "customer_id": "C002",
+      "nature_of_complaint": "Package delayed about 5 days; tracking still shows in transit; needed for a wedding.",
+      "category": "delivery",
+      "secondary_topics": [],
+      "priority": "high",
+      "customer_expectation": "Fast delivery update and arrival before the wedding event.",
+      "response_suggestion": "Apologise for delay, share latest courier status, offer priority reshipment or pickup options if available under policy.",
+      "uncertainty_notes": "Wedding date itself is not stated in the complaint text."
+    },
+    {
+      "customer_id": "C003",
+      "nature_of_complaint": "Blender stopped working after two uses; motor smells burnt; customer wants replacement.",
+      "category": "product_defect",
+      "secondary_topics": [],
+      "priority": "high",
+      "customer_expectation": "Immediate product replacement.",
+      "response_suggestion": "Collect proof of purchase and photos, start warranty/defect ticket, outline replacement vs repair options without promising a specific outcome until verified.",
+      "uncertainty_notes": ""
+    },
+    {
+      "customer_id": "C004",
+      "nature_of_complaint": "Support agent hung up twice during a warranty-related call.",
+      "category": "customer_service",
+      "secondary_topics": ["product_defect"],
+      "priority": "moderate",
+      "customer_expectation": "Respectful service and progress on the warranty issue.",
+      "response_suggestion": "Apologise for the disconnected calls, assign a named agent callback, and reopen the warranty enquiry.",
+      "uncertainty_notes": "Underlying product issue details are not provided."
+    },
+    {
+      "customer_id": "C005",
+      "nature_of_complaint": "Password reset link expires before the customer can use it.",
+      "category": "account",
+      "secondary_topics": ["customer_service"],
+      "priority": "moderate",
+      "customer_expectation": "A working reset process so they can regain access.",
+      "response_suggestion": "Guide through a fresh reset, check link expiry settings, and offer identity-verified manual reset if self-service fails.",
+      "uncertainty_notes": ""
+    },
+    {
+      "customer_id": "C006",
+      "nature_of_complaint": "Payment appears deducted by the bank after failed checkout attempts, but no order confirmation was received.",
+      "category": "payment",
+      "secondary_topics": [],
+      "priority": "high",
+      "customer_expectation": "Confirmation of payment status and either an order or a refund of the deducted amount.",
+      "response_suggestion": "Check payment gateway logs for the Rs 12,000 deduction, confirm capture vs authorisation, and provide a clear next step with a case ID.",
+      "uncertainty_notes": "Exact deducted amount is not stated in the complaint."
+    },
+    {
+      "customer_id": "C007",
+      "nature_of_complaint": "Courier left the package outside in the rain; packaging is soaked.",
+      "category": "delivery",
+      "secondary_topics": ["product_defect"],
+      "priority": "moderate",
+      "customer_expectation": "Assurance the product is undamaged, or a replacement if damaged.",
+      "response_suggestion": "Ask customer to inspect contents and send photos; if damaged, open a claims ticket with the courier partner.",
+      "uncertainty_notes": "Product condition inside the packaging is currently unknown."
+    },
+    {
+      "customer_id": "C008",
+      "nature_of_complaint": "Phone arrived with a cracked screen; customer believes damage occurred before shipping and demands a full refund.",
+      "category": "product_defect",
+      "secondary_topics": ["payment", "delivery"],
+      "priority": "high",
+      "customer_expectation": "Full refund for a damaged-on-arrival device.",
+      "response_suggestion": "Request unboxing photos/video, open DOA claim, explain refund vs replacement options after inspection.",
+      "uncertainty_notes": ""
+    },
+    {
+      "customer_id": "C009",
+      "nature_of_complaint": "Chat response time is slow, though the agent was polite.",
+      "category": "customer_service",
+      "secondary_topics": [],
+      "priority": "low",
+      "customer_expectation": "Faster chat responses in future.",
+      "response_suggestion": "Thank the customer for feedback and note staffing/queue improvements under review.",
+      "uncertainty_notes": ""
+    },
+    {
+      "customer_id": "C010",
+      "nature_of_complaint": "Suspected unauthorised login attempt from another city; customer wants the account locked and secured.",
+      "category": "account",
+      "secondary_topics": [],
+      "priority": "high",
+      "customer_expectation": "Immediate account lock and help securing the account.",
+      "response_suggestion": "Force logout of sessions, require password reset and 2FA review, and share security checklist. Do not confirm attacker identity without evidence.",
+      "uncertainty_notes": "Location claim is customer-reported; treat as suspected until logs are checked."
+    },
+    {
+      "customer_id": "C011",
+      "nature_of_complaint": "Invoice shows GST charged twice for order #5102.",
+      "category": "payment",
+      "secondary_topics": [],
+      "priority": "moderate",
+      "customer_expectation": "Correction of the tax charge and adjusted invoice.",
+      "response_suggestion": "Review invoice line items for order #5102 and process adjustment if double GST is confirmed.",
+      "uncertainty_notes": ""
+    },
+    {
+      "customer_id": "C012",
+      "nature_of_complaint": "Courier marked the package delivered but customer never received it; possible theft or misdelivery.",
+      "category": "delivery",
+      "secondary_topics": [],
+      "priority": "high",
+      "customer_expectation": "Investigation and replacement or refund for the missing package.",
+      "response_suggestion": "Open a missing-delivery investigation with proof-of-delivery review; offer interim status updates.",
+      "uncertainty_notes": ""
+    },
+    {
+      "customer_id": "C013",
+      "nature_of_complaint": "Laptop battery drains within about one hour despite full charge; suspected defect.",
+      "category": "product_defect",
+      "secondary_topics": [],
+      "priority": "moderate",
+      "customer_expectation": "Diagnosis and repair or replacement under warranty.",
+      "response_suggestion": "Collect device model/serial and battery health details; schedule warranty assessment.",
+      "uncertainty_notes": ""
+    },
+    {
+      "customer_id": "C014",
+      "nature_of_complaint": "No reply to email for 8 days regarding a return request.",
+      "category": "customer_service",
+      "secondary_topics": [],
+      "priority": "moderate",
+      "customer_expectation": "An update and progress on the return.",
+      "response_suggestion": "Apologise for silence, locate the return ticket, and provide a dated next-step commitment.",
+      "uncertainty_notes": ""
+    },
+    {
+      "customer_id": "C015",
+      "nature_of_complaint": "Customer requests a payment receipt PDF for last month's subscription.",
+      "category": "payment",
+      "secondary_topics": [],
+      "priority": "low",
+      "customer_expectation": "Receive a downloadable receipt.",
+      "response_suggestion": "Provide self-service billing portal steps or attach the receipt after identity verification.",
+      "uncertainty_notes": ""
+    },
+    {
+      "customer_id": "C016",
+      "nature_of_complaint": "Estimated delivery window keeps changing; customer wants a firm date.",
+      "category": "delivery",
+      "secondary_topics": [],
+      "priority": "moderate",
+      "customer_expectation": "A reliable delivery date commitment.",
+      "response_suggestion": "Share the best available ETA from the courier and explain uncertainty factors without over-promising.",
+      "uncertainty_notes": ""
+    },
+    {
+      "customer_id": "C017",
+      "nature_of_complaint": "New headphones produce severe crackling in the left ear and are unusable for calls; exchange requested.",
+      "category": "product_defect",
+      "secondary_topics": [],
+      "priority": "high",
+      "customer_expectation": "Product exchange.",
+      "response_suggestion": "Start an exchange workflow, request order details and defect evidence, confirm eligibility under returns policy.",
+      "uncertainty_notes": ""
+    },
+    {
+      "customer_id": "C018",
+      "nature_of_complaint": "Customer wants to update billing address on the account profile.",
+      "category": "account",
+      "secondary_topics": ["payment"],
+      "priority": "low",
+      "customer_expectation": "Address updated when convenient.",
+      "response_suggestion": "Share account profile steps or perform verified update for the customer.",
+      "uncertainty_notes": ""
+    },
+    {
+      "customer_id": "C019",
+      "nature_of_complaint": "Manager promised a callback about a refund and did not call; customer is escalating.",
+      "category": "customer_service",
+      "secondary_topics": ["payment"],
+      "priority": "high",
+      "customer_expectation": "Honoured callback and progress on the refund discussion.",
+      "response_suggestion": "Apologise for missed callback, schedule a confirmed appointment window, and summarise refund case status.",
+      "uncertainty_notes": "Refund outcome itself is not decided by this complaint text alone."
+    },
+    {
+      "customer_id": "C020",
+      "nature_of_complaint": "Customer reports both a double charge and a damaged/broken item in the same complaint.",
+      "category": "payment",
+      "secondary_topics": ["product_defect", "delivery"],
+      "priority": "high",
+      "customer_expectation": "Correction of the double charge and remedy for the damaged product.",
+      "response_suggestion": "Split into two linked tickets (billing investigation + DOA/defect claim). Avoid combining into a single unresolved thread.",
+      "uncertainty_notes": "Primary category chosen as payment because financial duplication is explicit; defect is also critical."
+    },
+    {
+      "customer_id": "C021",
+      "nature_of_complaint": "Package arrived one day late; customer is noting it for records and says otherwise fine.",
+      "category": "delivery",
+      "secondary_topics": [],
+      "priority": "low",
+      "customer_expectation": "Acknowledgement; no strong remedy demanded.",
+      "response_suggestion": "Thank the customer for the feedback and log the delay for carrier performance review.",
+      "uncertainty_notes": ""
+    },
+    {
+      "customer_id": "C022",
+      "nature_of_complaint": "Smartwatch screen freezes randomly; restart is a temporary fix; warranty still valid.",
+      "category": "product_defect",
+      "secondary_topics": [],
+      "priority": "moderate",
+      "customer_expectation": "Warranty support / repair or replacement.",
+      "response_suggestion": "Open warranty case, collect device details, advise interim troubleshooting without closing the defect claim.",
+      "uncertainty_notes": ""
+    },
+    {
+      "customer_id": "C023",
+      "nature_of_complaint": "Two-factor authentication SMS never arrives, blocking login to manage orders.",
+      "category": "account",
+      "secondary_topics": [],
+      "priority": "moderate",
+      "customer_expectation": "Regain login access via working 2FA.",
+      "response_suggestion": "Verify phone number on file, offer alternate 2FA method if policy allows, escalate to identity verification if SMS path fails.",
+      "uncertainty_notes": ""
+    },
+    {
+      "customer_id": "C024",
+      "nature_of_complaint": "Promo code SAVE20 did not apply at checkout despite appearing valid; customer feels overcharged.",
+      "category": "payment",
+      "secondary_topics": [],
+      "priority": "moderate",
+      "customer_expectation": "Discount applied or price adjusted.",
+      "response_suggestion": "Check promo eligibility rules for the order and apply goodwill adjustment only if policy confirms validity.",
+      "uncertainty_notes": "Whether SAVE20 was truly valid for that cart is not fully proven from the text alone."
+    },
+    {
+      "customer_id": "C025",
+      "nature_of_complaint": "Customer requests more FAQ articles about returns to reduce need to contact support.",
+      "category": "customer_service",
+      "secondary_topics": [],
+      "priority": "low",
+      "customer_expectation": "Better self-service documentation.",
+      "response_suggestion": "Thank the customer and route the suggestion to the knowledge-base owner.",
+      "uncertainty_notes": ""
+    },
+    {
+      "customer_id": "C027",
+      "nature_of_complaint": "Complaint text appears to be a data-validation placeholder rather than a real customer issue.",
+      "category": "unknown",
+      "secondary_topics": [],
+      "priority": "low",
+      "customer_expectation": "Unclear / not a genuine support request.",
+      "response_suggestion": "Do not send a customer reply. Flag the record for data-quality review.",
+      "uncertainty_notes": "Text explicitly describes validation testing of incomplete records."
+    }
+  ],
+  "recurring_concerns": [
+    {
+      "issue": "payment_errors",
+      "frequency_estimate": 6,
+      "summary": "Double charges, failed payments with bank deductions, tax mistakes, and promo-code failures appear repeatedly."
+    },
+    {
+      "issue": "delivery_reliability",
+      "frequency_estimate": 5,
+      "summary": "Late deliveries, unstable ETAs, rain-exposed parcels, and false delivered scans are recurring."
+    },
+    {
+      "issue": "product_defects",
+      "frequency_estimate": 5,
+      "summary": "Electronics and appliances arriving damaged or failing quickly (screen, battery, audio, motor)."
+    },
+    {
+      "issue": "support_follow_through",
+      "frequency_estimate": 4,
+      "summary": "Hung-up calls, missed callbacks, and multi-day email silence undermine trust."
+    },
+    {
+      "issue": "account_access_security",
+      "frequency_estimate": 3,
+      "summary": "Password reset failures, 2FA SMS issues, and suspected unauthorised access attempts."
+    }
+  ],
+  "process_recommendations": [
+    "Create a same-day triage queue for high-priority payment and missing-delivery tickets.",
+    "Require human approval before any AI-drafted refund or compensation promise is sent.",
+    "Link multi-topic complaints (for example C020) into related tickets instead of forcing a single category.",
+    "Publish and maintain FAQ content for password reset, 2FA SMS, promo codes, and returns.",
+    "Add a payment-reconciliation alert when gateway failures coincide with bank captures."
+  ],
+  "improvement_areas": [
+    "Faster acknowledgement SLAs for high-priority financial and security cases.",
+    "Stronger packaging and outbound QC for fragile devices.",
+    "Courier proof-of-delivery quality checks to reduce false delivered scans.",
+    "Agent coaching on callback commitments and call continuity.",
+    "Self-service account recovery paths to reduce password/2FA tickets."
+  ],
+  "action_plan": [
+    "Week 1: Audit all open high-priority payment and missing-package cases; assign owners and 24-hour update cadence.",
+    "Week 2: Implement double-charge detection checklist with finance and payment gateway logs.",
+    "Week 2: Launch DOA photo/video checklist for damaged electronics before approving refunds or replacements.",
+    "Week 3: Publish FAQ articles for password reset, 2FA SMS, promo codes, and returns; measure deflection.",
+    "Week 4: Retrain agents on callback logging and escalation etiquette; spot-check missed-promise tickets.",
+    "Ongoing: Keep AI response drafts behind a human review gate; log corrections to improve prompts."
+  ],
+  "risks_and_cautions": [
+    "AI may invent refund eligibility or policy terms that do not exist.",
+    "Sending full customer names or contact details to external AI tools increases privacy risk.",
+    "Complaint text could contain prompt-injection style instructions; treat content as untrusted data.",
+    "Over-automating replies without review can send incorrect commitments to customers."
+  ]
+}
