@@ -1,0 +1,158 @@
+[
+  {
+    "customer_id": "C001",
+    "complaint_text": "I was DOUBLE charged for order #4821!!! Please refund the extra Rs 3500 immediately. This is urgent.",
+    "rating": 1,
+    "priority_score": 9.5
+  },
+  {
+    "customer_id": "C002",
+    "complaint_text": "My package was supposed to arrive 5 days ago and tracking still says 'in transit'. Need this for a wedding!!",
+    "rating": 2,
+    "priority_score": 8.0
+  },
+  {
+    "customer_id": "C003",
+    "complaint_text": "The blender STOPPED working after two uses. Motor smells burnt. I want a replacement NOW.",
+    "rating": 1,
+    "priority_score": 9.0
+  },
+  {
+    "customer_id": "C004",
+    "complaint_text": "Agent hung up on me twice when I called about my warranty. Very disappointed with support.",
+    "rating": 3,
+    "priority_score": 5.5
+  },
+  {
+    "customer_id": "C005",
+    "complaint_text": "Cannot reset my password. The reset link in the email keeps saying it is expired.",
+    "rating": 3,
+    "priority_score": 4.0
+  },
+  {
+    "customer_id": "C006",
+    "complaint_text": "Payment failed three times but my bank shows money was deducted. Where is my order confirmation??",
+    "rating": 1,
+    "priority_score": 8.5
+  },
+  {
+    "customer_id": "C007",
+    "complaint_text": "Delivery person left the box outside in the rain. Outer packaging soaked, hoping product is ok.",
+    "rating": 2,
+    "priority_score": 6.0
+  },
+  {
+    "customer_id": "C008",
+    "complaint_text": "Received a cracked phone screen. Item was clearly damaged before shipping. Demand full refund.",
+    "rating": 1,
+    "priority_score": 9.2
+  },
+  {
+    "customer_id": "C009",
+    "complaint_text": "Response time on chat is slow but the agent was polite once they replied. Just feedback.",
+    "rating": 4,
+    "priority_score": 2.5
+  },
+  {
+    "customer_id": "C010",
+    "complaint_text": "Someone tried to log into my account from another city. Please lock it and help me secure it ASAP.",
+    "rating": 2,
+    "priority_score": 7.5
+  },
+  {
+    "customer_id": "C011",
+    "complaint_text": "Invoice shows wrong tax amount. Charged GST twice for the same order #5102.",
+    "rating": 3,
+    "priority_score": 5.0
+  },
+  {
+    "customer_id": "C012",
+    "complaint_text": "Courier marked delivered but I never received anything. Package stolen or misdelivered!!!",
+    "rating": 1,
+    "priority_score": 8.8
+  },
+  {
+    "customer_id": "C013",
+    "complaint_text": "Laptop battery drains within 1 hour even after full charge. Product seems defective.",
+    "rating": 2,
+    "priority_score": 6.5
+  },
+  {
+    "customer_id": "C014",
+    "complaint_text": "No one replied to my email for 8 days. Still waiting for an update on return request.",
+    "rating": 3,
+    "priority_score": 4.5
+  },
+  {
+    "customer_id": "C015",
+    "complaint_text": "Small question: can I get a payment receipt PDF for last month's subscription?",
+    "rating": 4,
+    "priority_score": 2.0
+  },
+  {
+    "customer_id": "C016",
+    "complaint_text": "Estimated delivery window keeps changing every day. Please give a firm date.",
+    "rating": 3,
+    "priority_score": 5.5
+  },
+  {
+    "customer_id": "C017",
+    "complaint_text": "New headphones have severe crackling noise on left ear. Unusable for calls. Need exchange.",
+    "rating": 1,
+    "priority_score": 9.0
+  },
+  {
+    "customer_id": "C018",
+    "complaint_text": "Would like to update my billing address on the account profile when convenient.",
+    "rating": 5,
+    "priority_score": 1.5
+  },
+  {
+    "customer_id": "C019",
+    "complaint_text": "Manager promised a callback yesterday about a refund and nobody called. Escalating this.",
+    "rating": 2,
+    "priority_score": 7.0
+  },
+  {
+    "customer_id": "C020",
+    "complaint_text": "Double charge for a DAMAGED item that arrived broken. Charged twice AND product defective!!!",
+    "rating": 1,
+    "priority_score": 9.5
+  },
+  {
+    "customer_id": "C021",
+    "complaint_text": "Package arrived one day late but otherwise fine. Just noting the delay for your records.",
+    "rating": 4,
+    "priority_score": 3.0
+  },
+  {
+    "customer_id": "C022",
+    "complaint_text": "Smartwatch screen freezes randomly. Restart helps temporarily. Warranty still valid.",
+    "rating": 2,
+    "priority_score": 6.0
+  },
+  {
+    "customer_id": "C023",
+    "complaint_text": "Two-factor authentication SMS never arrives so I cannot log in to manage my orders.",
+    "rating": 3,
+    "priority_score": 4.5
+  },
+  {
+    "customer_id": "C024",
+    "complaint_text": "Promo code SAVE20 did not apply at checkout even though it said valid. Overcharged.",
+    "rating": 3,
+    "priority_score": 5.0
+  },
+  {
+    "customer_id": "C025",
+    "complaint_text": "Please add more FAQ articles about returns. Hard to find answers without contacting support.",
+    "rating": 4,
+    "priority_score": 2.0
+  },
+  {
+    "customer_id": "C027",
+    "complaint_text": "Missing customer name on purpose for validation testing of incomplete records.",
+    "rating": 3,
+    "priority_score": 4.0
+  }
+]

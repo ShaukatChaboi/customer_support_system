@@ -1,0 +1,64 @@
+{
+  "total_valid_complaints": 26,
+  "total_skipped_rows": 2,
+  "category_distribution": {
+    "payment": 5,
+    "delivery": 5,
+    "product_defect": 6,
+    "customer_service": 5,
+    "account": 4,
+    "unknown": 1
+  },
+  "priority_distribution": {
+    "high": 10,
+    "moderate": 11,
+    "low": 5
+  },
+  "average_rating": 2.46,
+  "most_frequent_issue_terms": [
+    [
+      "charged",
+      3
+    ],
+    [
+      "order",
+      3
+    ],
+    [
+      "refund",
+      3
+    ],
+    [
+      "package",
+      3
+    ],
+    [
+      "twice",
+      3
+    ],
+    [
+      "product",
+      3
+    ],
+    [
+      "days",
+      2
+    ],
+    [
+      "need",
+      2
+    ]
+  ],
+  "skipped_details": [
+    {
+      "row_number": 27,
+      "customer_id": "C026",
+      "reason": "Invalid rating for C026"
+    },
+    {
+      "row_number": 29,
+      "customer_id": "C028",
+      "reason": "Empty complaint_text for C028"
+    }
+  ]
+}

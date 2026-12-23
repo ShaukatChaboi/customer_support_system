@@ -1,0 +1,61 @@
+{
+  "comparison_stats": {
+    "compared": 26,
+    "matches": 24,
+    "discrepancies": 2,
+    "match_rate_percent": 92.3
+  },
+  "discrepancies": [
+    {
+      "customer_id": "C020",
+      "type": "mismatch",
+      "detail": "category Python=product_defect vs AI=payment",
+      "python_category": "product_defect",
+      "python_priority": "high",
+      "ai_category": "payment",
+      "ai_priority": "high",
+      "complaint_excerpt": "Double charge for a DAMAGED item that arrived broken. Charged twice AND product defective!!!",
+      "possible_reason": "Complaint spans multiple topics (payment, delivery, product_defect); keyword logic picks one winner while AI may choose differently. Python uses fixed keyword lists; AI uses full-sentence meaning and tone."
+    },
+    {
+      "customer_id": "C027",
+      "type": "mismatch",
+      "detail": "priority Python=moderate vs AI=low",
+      "python_category": "unknown",
+      "python_priority": "moderate",
+      "ai_category": "unknown",
+      "ai_priority": "low",
+      "complaint_excerpt": "Missing customer name on purpose for validation testing of incomplete records.",
+      "possible_reason": "Python priority uses rating/score/urgent keywords; AI may infer urgency from emotional tone."
+    }
+  ],
+  "top_critical_issues": [
+    {
+      "issue": "product_defect",
+      "high_priority_count": 4,
+      "ai_mentioned": true,
+      "score": 13,
+      "evidence": [
+        "Electronics and appliances arriving damaged or failing quickly (screen, battery, audio, motor)."
+      ]
+    },
+    {
+      "issue": "payment",
+      "high_priority_count": 2,
+      "ai_mentioned": true,
+      "score": 10,
+      "evidence": [
+        "Double charges, failed payments with bank deductions, tax mistakes, and promo-code failures appear repeatedly."
+      ]
+    },
+    {
+      "issue": "delivery",
+      "high_priority_count": 2,
+      "ai_mentioned": true,
+      "score": 9,
+      "evidence": [
+        "Late deliveries, unstable ETAs, rain-exposed parcels, and false delivered scans are recurring."
+      ]
+    }
+  ]
+}
