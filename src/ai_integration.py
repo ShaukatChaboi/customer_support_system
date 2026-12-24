@@ -7,6 +7,61 @@ import json
 import os
 
 
+ALLOWED_CATEGORIES = {
+    "payment",
+    "delivery",
+    "product_defect",
+    "customer_service",
+    "account",
+    "unknown",
+}
+ALLOWED_PRIORITIES = {"high", "moderate", "low"}
+REQUIRED_COMPLAINT_FIELDS = {
+    "customer_id",
+    "nature_of_complaint",
+    "category",
+    "priority",
+    "customer_expectation",
+    "response_suggestion",
+    "uncertainty_notes",
+}
+
+
+def validate_ai_analysis(data):
+    """Validate the closed-label AI schema before it enters the pipeline."""
+    complaints = data.get("complaints")
+    if not isinstance(complaints, list):
+        raise ValueError("AI analysis JSON missing a 'complaints' list.")
+
+    seen_ids = set()
+    for index, item in enumerate(complaints, start=1):
+        if not isinstance(item, dict):
+            raise ValueError("AI complaint entry " + str(index) + " must be an object.")
+
+        missing_fields = REQUIRED_COMPLAINT_FIELDS - set(item.keys())
+        if missing_fields:
+            raise ValueError(
+                "AI complaint entry "
+                + str(index)
+                + " missing fields: "
+                + ", ".join(sorted(missing_fields))
+            )
+
+        customer_id = str(item["customer_id"]).strip()
+        if customer_id == "":
+            raise ValueError("AI complaint entry " + str(index) + " has an empty customer_id.")
+        if customer_id in seen_ids:
+            raise ValueError("AI analysis has duplicate customer_id: " + customer_id)
+        seen_ids.add(customer_id)
+
+        category = str(item["category"]).strip().lower().replace(" ", "_")
+        priority = str(item["priority"]).strip().lower()
+        if category not in ALLOWED_CATEGORIES:
+            raise ValueError("AI analysis has invalid category for " + customer_id + ": " + category)
+        if priority not in ALLOWED_PRIORITIES:
+            raise ValueError("AI analysis has invalid priority for " + customer_id + ": " + priority)
+
+
 def load_ai_analysis(json_path):
     """Load AI-generated analysis from a JSON file."""
     if not os.path.exists(json_path):
@@ -18,8 +73,7 @@ def load_ai_analysis(json_path):
     except json.JSONDecodeError as error:
         raise ValueError("AI analysis JSON is invalid: " + str(error))
 
-    if "complaints" not in data:
-        raise ValueError("AI analysis JSON missing 'complaints' list.")
+    validate_ai_analysis(data)
 
     return data
 

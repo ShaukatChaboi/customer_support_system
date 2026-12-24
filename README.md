@@ -118,7 +118,7 @@ customer_support_system/
 └── README.md
 ```
 
-`Submission.pdf` is the primary assessment submission file. `Submission.html` is the printable source for that PDF. Neither file is required to run the pipeline.
+`Submission.pdf` is the assessment evidence pack. Submit it together with `customer_support_system_submission.zip`, which contains the complete source code and all required artefacts. `Submission.html` is the printable source for the PDF. Neither file is required to run the pipeline.
 
 ## Dataset
 
@@ -143,7 +143,7 @@ On the current sample, Python and the validated AI JSON match on 24 of 26 record
 | `ai/outputs/ai_analysis_v2.json` | Structured analysis used by the Python pipeline |
 | `ai/validation_log.md` | Fact checks, rejected claims, and discrepancy notes |
 
-Checks included confirming customer IDs, allowed category and priority labels, and whether quoted order IDs or amounts appear in the original complaint. One example of a rejected claim: a C006 draft mentioned a "Rs 12,000" deduction that does not appear in the source text.
+Checks included confirming customer IDs, allowed category and priority labels, and whether quoted order IDs or amounts appear in the original complaint. One early C006 draft mentioned a "Rs 12,000" deduction that does not appear in the source text; the validated v2 output was corrected to remove that amount before integration.
 
 To repeat AI analysis, paste `data/customers_anonymised_for_ai.json` into the chat tool with `ai/prompts/prompt_v2.txt`, save the JSON, then re-run `python3 src/main.py`. Chat-model results can vary; treat new output as unverified until it is checked and logged.
 
@@ -177,7 +177,7 @@ Further notes on consistency, review gates, and risks are in [`docs/reliability_
 
 ## Assessment submission
 
-This repository can be submitted as an individual technical assessment. Submit **one PDF** (`Submission.pdf`) that includes the GitHub repository link and the assignment artefact checklist. The six required items live in this public repository:
+This repository can be submitted as an individual technical assessment. Submit `Submission.pdf` together with `customer_support_system_submission.zip`; the archive contains all six required assignment items. The PDF includes the GitHub repository link and an evidence summary.
 
 https://github.com/ShaukatChaboi/customer_support_system
 

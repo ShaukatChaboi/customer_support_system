@@ -35,7 +35,7 @@ All AI findings were checked against `data/customers_raw.csv` and the anonymised
 | ID / Area | AI claim | Validation result |
 |---|---|---|
 | Prompt v1 overall | "Always refund immediately" / "fire the courier partner" | **Unsupported.** No policy evidence in dataset. Rejected. |
-| C006 response draft | Mentions "Rs 12,000 deduction" | **Incorrect / invented.** Original complaint does not state an amount. Flagged for removal before any customer reply. |
+| C006 response draft | Originally mentioned "Rs 12,000 deduction" | **Incorrect / invented.** Original complaint does not state an amount. The draft was corrected in the validated v2 JSON before integration. |
 | Prompt v1 C027 | Suggested "ignore?" casually | Weak handling; v2 correctly marks unknown and blocks customer reply |
 
 ### Intentional Python vs AI discrepancies (expected, not AI "bugs")
@@ -62,4 +62,4 @@ All AI findings were checked against `data/customers_raw.csv` and the anonymised
 
 ## Conclusion
 
-Prompt v2 output is usable as **decision support** after removing the invented C006 amount and rejecting v1 policy opinions. Integration into the Python report uses the validated v2 JSON only.
+Prompt v2 output is usable as **decision support** after correcting the invented C006 amount and rejecting v1 policy opinions. The current `ai_analysis_v2.json` contains the corrected, amount-free C006 draft; integration uses this validated file only.

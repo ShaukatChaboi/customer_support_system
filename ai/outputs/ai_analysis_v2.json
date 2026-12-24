@@ -63,7 +63,7 @@
       "secondary_topics": [],
       "priority": "high",
       "customer_expectation": "Confirmation of payment status and either an order or a refund of the deducted amount.",
-      "response_suggestion": "Check payment gateway logs for the Rs 12,000 deduction, confirm capture vs authorisation, and provide a clear next step with a case ID.",
+      "response_suggestion": "Check payment gateway logs for the reported bank deduction, confirm capture versus authorisation, and provide a clear next step with a case ID. Do not state an amount unless it is verified.",
       "uncertainty_notes": "Exact deducted amount is not stated in the complaint."
     },
     {

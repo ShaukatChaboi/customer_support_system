@@ -2,11 +2,11 @@ __pycache__/
 *.pyc
 .DS_Store
 
-# Local LMS submission pack and assessment writeups (not part of the public code repo)
-Submission.pdf
-Submission.html
-HOW_TO_SUBMIT.md
-docs/implementation_explanation.md
-docs/reliability_and_risks.md
-docs/workflow.md
-report/management_report.md
+# Local editor and operating-system files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Locally generated delivery archives; source artefacts and Submission.pdf are tracked.
+*.zip
